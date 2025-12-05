@@ -1,0 +1,1019 @@
+{
+  "version": "0.1",
+  "meta": {
+    "language": "ja-en",
+    "description": "LLM用 女性ファッションオントロジー（プロンプト生成向け）"
+  },
+  "necklines": [
+    {
+      "id": "crew_neck",
+      "ja": "クルーネック",
+      "en": "crew neck",
+      "prompt": "crew neck"
+    },
+    {
+      "id": "v_neck",
+      "ja": "Vネック",
+      "en": "V-neck",
+      "prompt": "V-neck"
+    },
+    {
+      "id": "boat_neck",
+      "ja": "ボートネック",
+      "en": "boat neck",
+      "prompt": "boat neck neckline"
+    },
+    {
+      "id": "square_neck",
+      "ja": "スクエアネック",
+      "en": "square neck",
+      "prompt": "square neckline"
+    },
+    {
+      "id": "turtleneck",
+      "ja": "タートルネック",
+      "en": "turtleneck",
+      "prompt": "turtleneck"
+    },
+    {
+      "id": "high_neck",
+      "ja": "ハイネック",
+      "en": "high neck",
+      "prompt": "high neck collar"
+    },
+    {
+      "id": "cowl_neck",
+      "ja": "カウルネック",
+      "en": "cowl neck",
+      "prompt": "cowl neck with draped fabric"
+    },
+    {
+      "id": "sweetheart",
+      "ja": "スイートハートネック",
+      "en": "sweetheart neckline",
+      "prompt": "sweetheart neckline"
+    },
+    {
+      "id": "off_shoulder",
+      "ja": "オフショルダー",
+      "en": "off-the-shoulder",
+      "prompt": "off-the-shoulder neckline"
+    },
+    {
+      "id": "one_shoulder",
+      "ja": "ワンショルダー",
+      "en": "one-shoulder",
+      "prompt": "one-shoulder neckline"
+    },
+    {
+      "id": "halter_neck",
+      "ja": "ホルターネック",
+      "en": "halter neck",
+      "prompt": "halter neck"
+    },
+    {
+      "id": "keyhole",
+      "ja": "キーホールネック",
+      "en": "keyhole neckline",
+      "prompt": "keyhole cut-out at the chest"
+    },
+    {
+      "id": "surplice_wrap",
+      "ja": "サープリス／カシュクール",
+      "en": "surplice wrap neckline",
+      "prompt": "surplice wrap neckline"
+    },
+    {
+      "id": "jewel_neck",
+      "ja": "ジュエルネック",
+      "en": "jewel neck",
+      "prompt": "jewel neckline"
+    }
+  ],
+  "sleeves": [
+    {
+      "id": "cap_sleeve",
+      "ja": "キャップスリーブ",
+      "en": "cap sleeve",
+      "prompt": "cap sleeves"
+    },
+    {
+      "id": "puff_sleeve",
+      "ja": "パフスリーブ",
+      "en": "puff sleeve",
+      "prompt": "puff sleeves"
+    },
+    {
+      "id": "bishop_sleeve",
+      "ja": "ビショップスリーブ",
+      "en": "bishop sleeve",
+      "prompt": "bishop sleeves"
+    },
+    {
+      "id": "leg_of_mutton",
+      "ja": "レッグオブマトン",
+      "en": "leg-of-mutton sleeve",
+      "prompt": "leg-of-mutton sleeves"
+    },
+    {
+      "id": "bell_sleeve",
+      "ja": "ベルスリーブ",
+      "en": "bell sleeve",
+      "prompt": "bell sleeves"
+    },
+    {
+      "id": "raglan_sleeve",
+      "ja": "ラグランスリーブ",
+      "en": "raglan sleeve",
+      "prompt": "raglan sleeves"
+    },
+    {
+      "id": "dolman_sleeve",
+      "ja": "ドルマンスリーブ",
+      "en": "dolman sleeve",
+      "prompt": "dolman sleeves"
+    },
+    {
+      "id": "kimono_sleeve",
+      "ja": "着物スリーブ",
+      "en": "kimono sleeve",
+      "prompt": "kimono sleeves"
+    },
+    {
+      "id": "butterfly_sleeve",
+      "ja": "バタフライスリーブ",
+      "en": "butterfly sleeve",
+      "prompt": "butterfly sleeves"
+    }
+  ],
+  "tops": [
+    {
+      "id": "blouse",
+      "ja": "ブラウス",
+      "en": "blouse",
+      "prompt": "feminine blouse"
+    },
+    {
+      "id": "pussybow_blouse",
+      "ja": "ボウタイブラウス",
+      "en": "pussybow blouse",
+      "prompt": "pussybow blouse with ribbon tie"
+    },
+    {
+      "id": "crop_top",
+      "ja": "クロップトップ",
+      "en": "crop top",
+      "prompt": "cropped top exposing midriff"
+    },
+    {
+      "id": "bodysuit",
+      "ja": "ボディスーツ",
+      "en": "bodysuit",
+      "prompt": "tight bodysuit top"
+    },
+    {
+      "id": "corset_top",
+      "ja": "コルセットトップ",
+      "en": "corset top",
+      "prompt": "corset-style top emphasizing waist"
+    },
+    {
+      "id": "peplum_top",
+      "ja": "ペプラムトップ",
+      "en": "peplum top",
+      "prompt": "peplum top with flared hem"
+    },
+    {
+      "id": "knit_sweater",
+      "ja": "ニットセーター",
+      "en": "knit sweater",
+      "prompt": "soft knit sweater"
+    },
+    {
+      "id": "hoodie",
+      "ja": "フーディ",
+      "en": "hoodie",
+      "prompt": "casual hoodie"
+    },
+    {
+      "id": "cardigan",
+      "ja": "カーディガン",
+      "en": "cardigan",
+      "prompt": "knit cardigan"
+    },
+    {
+      "id": "shirt",
+      "ja": "シャツ",
+      "en": "shirt",
+      "prompt": "button-up shirt"
+    }
+  ],
+  "skirts": [
+    {
+      "id": "a_line_skirt",
+      "ja": "Aラインスカート",
+      "en": "A-line skirt",
+      "prompt": "A-line skirt"
+    },
+    {
+      "id": "pencil_skirt",
+      "ja": "ペンシルスカート",
+      "en": "pencil skirt",
+      "prompt": "pencil skirt"
+    },
+    {
+      "id": "pleated_skirt",
+      "ja": "プリーツスカート",
+      "en": "pleated skirt",
+      "prompt": "pleated skirt"
+    },
+    {
+      "id": "circle_skirt",
+      "ja": "サーキュラースカート",
+      "en": "circle skirt",
+      "prompt": "circular skirt"
+    },
+    {
+      "id": "mermaid_skirt",
+      "ja": "マーメイドスカート",
+      "en": "mermaid skirt",
+      "prompt": "mermaid skirt"
+    },
+    {
+      "id": "tiered_skirt",
+      "ja": "ティアードスカート",
+      "en": "tiered skirt",
+      "prompt": "tiered skirt"
+    },
+    {
+      "id": "balloon_skirt",
+      "ja": "バルーンスカート",
+      "en": "balloon skirt",
+      "prompt": "balloon skirt"
+    },
+    {
+      "id": "wrap_skirt",
+      "ja": "ラップスカート",
+      "en": "wrap skirt",
+      "prompt": "wrap skirt"
+    },
+    {
+      "id": "tulip_skirt",
+      "ja": "チューリップスカート",
+      "en": "tulip skirt",
+      "prompt": "tulip skirt"
+    },
+    {
+      "id": "godet_skirt",
+      "ja": "ゴデットスカート",
+      "en": "godet skirt",
+      "prompt": "godet skirt"
+    }
+  ],
+  "skirt_lengths": [
+    {
+      "id": "micro_mini",
+      "ja": "マイクロミニ",
+      "en": "micro mini length"
+    },
+    {
+      "id": "mini",
+      "ja": "ミニ丈",
+      "en": "mini length"
+    },
+    {
+      "id": "knee_length",
+      "ja": "ニーレングス",
+      "en": "knee-length"
+    },
+    {
+      "id": "midi",
+      "ja": "ミディ丈",
+      "en": "midi length"
+    },
+    {
+      "id": "tea_length",
+      "ja": "ミモレ／ティーレングス",
+      "en": "tea-length"
+    },
+    {
+      "id": "maxi",
+      "ja": "マキシ丈",
+      "en": "maxi length"
+    },
+    {
+      "id": "floor_length",
+      "ja": "フロアレングス",
+      "en": "floor-length"
+    }
+  ],
+  "pants": [
+    {
+      "id": "skinny_pants",
+      "ja": "スキニーパンツ",
+      "en": "skinny pants",
+      "prompt": "skinny jeans"
+    },
+    {
+      "id": "straight_pants",
+      "ja": "ストレートパンツ",
+      "en": "straight-leg pants",
+      "prompt": "straight-leg pants"
+    },
+    {
+      "id": "wide_leg_pants",
+      "ja": "ワイドパンツ",
+      "en": "wide-leg pants",
+      "prompt": "wide-leg pants"
+    },
+    {
+      "id": "palazzo_pants",
+      "ja": "パラッツォパンツ",
+      "en": "palazzo pants",
+      "prompt": "flowy palazzo pants"
+    },
+    {
+      "id": "flare_pants",
+      "ja": "フレアパンツ",
+      "en": "flare pants",
+      "prompt": "flare bell-bottom pants"
+    },
+    {
+      "id": "bootcut_jeans",
+      "ja": "ブーツカットジーンズ",
+      "en": "bootcut jeans",
+      "prompt": "bootcut jeans"
+    },
+    {
+      "id": "tapered_pants",
+      "ja": "テーパードパンツ",
+      "en": "tapered pants",
+      "prompt": "tapered pants"
+    },
+    {
+      "id": "cropped_pants",
+      "ja": "クロップドパンツ",
+      "en": "cropped pants",
+      "prompt": "cropped pants"
+    },
+    {
+      "id": "culottes",
+      "ja": "キュロット",
+      "en": "culottes",
+      "prompt": "culottes"
+    },
+    {
+      "id": "cargo_pants",
+      "ja": "カーゴパンツ",
+      "en": "cargo pants",
+      "prompt": "cargo pants with side pockets"
+    },
+    {
+      "id": "joggers",
+      "ja": "ジョガーパンツ",
+      "en": "jogger pants",
+      "prompt": "jogger pants"
+    },
+    {
+      "id": "harem_pants",
+      "ja": "ハーレムパンツ",
+      "en": "harem pants",
+      "prompt": "harem pants"
+    }
+  ],
+  "dress_silhouettes": [
+    {
+      "id": "empire_waist",
+      "ja": "エンパイアライン",
+      "en": "empire waist dress"
+    },
+    {
+      "id": "sheath_dress",
+      "ja": "シースドレス",
+      "en": "sheath dress"
+    },
+    {
+      "id": "shift_dress",
+      "ja": "シフトドレス",
+      "en": "shift dress"
+    },
+    {
+      "id": "wrap_dress",
+      "ja": "ラップドレス",
+      "en": "wrap dress"
+    },
+    {
+      "id": "bodycon_dress",
+      "ja": "ボディコンドレス",
+      "en": "bodycon dress"
+    },
+    {
+      "id": "slip_dress",
+      "ja": "スリップドレス",
+      "en": "slip dress"
+    },
+    {
+      "id": "shirt_dress",
+      "ja": "シャツドレス",
+      "en": "shirt dress"
+    },
+    {
+      "id": "sundress",
+      "ja": "サンドレス",
+      "en": "sundress"
+    },
+    {
+      "id": "cocktail_dress",
+      "ja": "カクテルドレス",
+      "en": "cocktail dress"
+    },
+    {
+      "id": "evening_gown",
+      "ja": "イブニングガウン",
+      "en": "evening gown"
+    },
+    {
+      "id": "ballgown",
+      "ja": "ボールガウン",
+      "en": "ball gown"
+    }
+  ],
+  "outer_coats": [
+    {
+      "id": "trench_coat",
+      "ja": "トレンチコート",
+      "en": "trench coat"
+    },
+    {
+      "id": "pea_coat",
+      "ja": "ピーコート",
+      "en": "pea coat"
+    },
+    {
+      "id": "duffle_coat",
+      "ja": "ダッフルコート",
+      "en": "duffle coat"
+    },
+    {
+      "id": "chesterfield_coat",
+      "ja": "チェスターフィールドコート",
+      "en": "chesterfield coat"
+    },
+    {
+      "id": "cocoon_coat",
+      "ja": "コクーンコート",
+      "en": "cocoon coat"
+    },
+    {
+      "id": "cape_coat",
+      "ja": "ケープコート",
+      "en": "cape coat"
+    }
+  ],
+  "outer_jackets": [
+    {
+      "id": "blazer",
+      "ja": "ブレザー",
+      "en": "blazer"
+    },
+    {
+      "id": "biker_jacket",
+      "ja": "ライダースジャケット",
+      "en": "biker leather jacket"
+    },
+    {
+      "id": "bomber_jacket",
+      "ja": "ボンバージャケット",
+      "en": "bomber jacket"
+    },
+    {
+      "id": "denim_jacket",
+      "ja": "デニムジャケット",
+      "en": "denim jacket"
+    },
+    {
+      "id": "sukajan",
+      "ja": "スカジャン",
+      "en": "souvenir jacket"
+    },
+    {
+      "id": "bolero",
+      "ja": "ボレロ",
+      "en": "bolero jacket"
+    }
+  ],
+  "materials": [
+    {
+      "id": "cotton",
+      "ja": "コットン",
+      "en": "cotton"
+    },
+    {
+      "id": "linen",
+      "ja": "リネン",
+      "en": "linen"
+    },
+    {
+      "id": "wool",
+      "ja": "ウール",
+      "en": "wool"
+    },
+    {
+      "id": "silk",
+      "ja": "シルク",
+      "en": "silk"
+    },
+    {
+      "id": "leather",
+      "ja": "レザー",
+      "en": "leather"
+    },
+    {
+      "id": "suede",
+      "ja": "スエード",
+      "en": "suede"
+    },
+    {
+      "id": "vinyl",
+      "ja": "ビニール",
+      "en": "vinyl PVC"
+    },
+    {
+      "id": "denim",
+      "ja": "デニム",
+      "en": "denim"
+    },
+    {
+      "id": "knit",
+      "ja": "ニット",
+      "en": "knit"
+    },
+    {
+      "id": "synthetic",
+      "ja": "合成繊維",
+      "en": "synthetic fabric"
+    }
+  ],
+  "weaves_textures": [
+    {
+      "id": "satin",
+      "ja": "サテン",
+      "en": "satin weave"
+    },
+    {
+      "id": "velvet",
+      "ja": "ベルベット",
+      "en": "velvet"
+    },
+    {
+      "id": "chiffon",
+      "ja": "シフォン",
+      "en": "chiffon"
+    },
+    {
+      "id": "organza",
+      "ja": "オーガンジー",
+      "en": "organza"
+    },
+    {
+      "id": "tulle",
+      "ja": "チュール",
+      "en": "tulle"
+    },
+    {
+      "id": "lace",
+      "ja": "レース",
+      "en": "lace"
+    },
+    {
+      "id": "tweed",
+      "ja": "ツイード",
+      "en": "tweed"
+    },
+    {
+      "id": "corduroy",
+      "ja": "コーデュロイ",
+      "en": "corduroy"
+    },
+    {
+      "id": "jacquard",
+      "ja": "ジャカード",
+      "en": "jacquard fabric"
+    }
+  ],
+  "colors": [
+    {
+      "id": "ivory",
+      "ja": "アイボリー",
+      "en": "ivory"
+    },
+    {
+      "id": "off_white",
+      "ja": "オフホワイト",
+      "en": "off-white"
+    },
+    {
+      "id": "charcoal",
+      "ja": "チャコール",
+      "en": "charcoal gray"
+    },
+    {
+      "id": "slate",
+      "ja": "スレートグレー",
+      "en": "slate gray"
+    },
+    {
+      "id": "crimson",
+      "ja": "クリムゾン",
+      "en": "crimson red"
+    },
+    {
+      "id": "burgundy",
+      "ja": "バーガンディ",
+      "en": "burgundy"
+    },
+    {
+      "id": "blush",
+      "ja": "ブラッシュピンク",
+      "en": "blush pink"
+    },
+    {
+      "id": "dusty_pink",
+      "ja": "ダスティピンク",
+      "en": "dusty pink"
+    },
+    {
+      "id": "fuchsia",
+      "ja": "フューシャ",
+      "en": "fuchsia"
+    },
+    {
+      "id": "teal",
+      "ja": "ティール",
+      "en": "teal"
+    },
+    {
+      "id": "turquoise",
+      "ja": "ターコイズ",
+      "en": "turquoise"
+    },
+    {
+      "id": "royal_blue",
+      "ja": "ロイヤルブルー",
+      "en": "royal blue"
+    },
+    {
+      "id": "navy",
+      "ja": "ネイビー",
+      "en": "navy"
+    },
+    {
+      "id": "sage",
+      "ja": "セージグリーン",
+      "en": "sage green"
+    },
+    {
+      "id": "olive",
+      "ja": "オリーブ",
+      "en": "olive green"
+    },
+    {
+      "id": "emerald",
+      "ja": "エメラルドグリーン",
+      "en": "emerald green"
+    },
+    {
+      "id": "mustard",
+      "ja": "マスタード",
+      "en": "mustard yellow"
+    },
+    {
+      "id": "ochre",
+      "ja": "オーカー",
+      "en": "ochre"
+    },
+    {
+      "id": "amber",
+      "ja": "アンバー",
+      "en": "amber"
+    },
+    {
+      "id": "lavender",
+      "ja": "ラベンダー",
+      "en": "lavender"
+    },
+    {
+      "id": "lilac",
+      "ja": "ライラック",
+      "en": "lilac"
+    },
+    {
+      "id": "plum",
+      "ja": "プラム",
+      "en": "plum"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "floral",
+      "ja": "フローラル",
+      "en": "floral print"
+    },
+    {
+      "id": "ditsy_floral",
+      "ja": "小花柄",
+      "en": "ditsy floral print"
+    },
+    {
+      "id": "bold_floral",
+      "ja": "大柄フローラル",
+      "en": "bold floral print"
+    },
+    {
+      "id": "tartan",
+      "ja": "タータンチェック",
+      "en": "tartan plaid"
+    },
+    {
+      "id": "gingham",
+      "ja": "ギンガムチェック",
+      "en": "gingham check"
+    },
+    {
+      "id": "houndstooth",
+      "ja": "千鳥格子",
+      "en": "houndstooth pattern"
+    },
+    {
+      "id": "paisley",
+      "ja": "ペイズリー",
+      "en": "paisley print"
+    },
+    {
+      "id": "damask",
+      "ja": "ダマスク柄",
+      "en": "damask pattern"
+    },
+    {
+      "id": "polka_dots",
+      "ja": "水玉",
+      "en": "polka dots"
+    },
+    {
+      "id": "stripes",
+      "ja": "ストライプ",
+      "en": "striped pattern"
+    },
+    {
+      "id": "animal_print",
+      "ja": "アニマルプリント",
+      "en": "animal print"
+    },
+    {
+      "id": "argyle",
+      "ja": "アーガイル",
+      "en": "argyle pattern"
+    },
+    {
+      "id": "camouflage",
+      "ja": "カモフラージュ",
+      "en": "camouflage pattern"
+    },
+    {
+      "id": "tie_dye",
+      "ja": "タイダイ",
+      "en": "tie-dye pattern"
+    }
+  ],
+  "footwear": [
+    {
+      "id": "stilettos",
+      "ja": "スティレットヒール",
+      "en": "stiletto heels"
+    },
+    {
+      "id": "kitten_heels",
+      "ja": "キトゥンヒール",
+      "en": "kitten heels"
+    },
+    {
+      "id": "wedge_sandals",
+      "ja": "ウェッジサンダル",
+      "en": "wedge sandals"
+    },
+    {
+      "id": "chunky_heels",
+      "ja": "チャンキーヒール",
+      "en": "chunky heels"
+    },
+    {
+      "id": "chelsea_boots",
+      "ja": "チェルシーブーツ",
+      "en": "chelsea boots"
+    },
+    {
+      "id": "combat_boots",
+      "ja": "コンバットブーツ",
+      "en": "combat boots"
+    },
+    {
+      "id": "thigh_high_boots",
+      "ja": "サイハイブーツ",
+      "en": "thigh-high boots"
+    },
+    {
+      "id": "mary_janes",
+      "ja": "メリージェーン",
+      "en": "Mary Jane shoes"
+    },
+    {
+      "id": "gladiator_sandals",
+      "ja": "グラディエーターサンダル",
+      "en": "gladiator sandals"
+    },
+    {
+      "id": "espadrilles",
+      "ja": "エスパドリーユ",
+      "en": "espadrilles"
+    }
+  ],
+  "headwear": [
+    {
+      "id": "beret",
+      "ja": "ベレー帽",
+      "en": "beret"
+    },
+    {
+      "id": "fedora",
+      "ja": "フェドラ",
+      "en": "fedora hat"
+    },
+    {
+      "id": "cloche",
+      "ja": "クロッシェ",
+      "en": "cloche hat"
+    },
+    {
+      "id": "bucket_hat",
+      "ja": "バケットハット",
+      "en": "bucket hat"
+    },
+    {
+      "id": "boater_hat",
+      "ja": "カンカン帽",
+      "en": "boater hat"
+    },
+    {
+      "id": "fascinator",
+      "ja": "ファシネーター",
+      "en": "fascinator headpiece"
+    }
+  ],
+  "bags": [
+    {
+      "id": "tote_bag",
+      "ja": "トートバッグ",
+      "en": "tote bag"
+    },
+    {
+      "id": "satchel",
+      "ja": "サッチェルバッグ",
+      "en": "satchel bag"
+    },
+    {
+      "id": "bucket_bag",
+      "ja": "バケットバッグ",
+      "en": "bucket bag"
+    },
+    {
+      "id": "clutch",
+      "ja": "クラッチバッグ",
+      "en": "clutch bag"
+    },
+    {
+      "id": "baguette_bag",
+      "ja": "バゲットバッグ",
+      "en": "baguette bag"
+    },
+    {
+      "id": "minaudiere",
+      "ja": "ミノディエール",
+      "en": "minaudière evening bag"
+    }
+  ],
+  "aesthetics": [
+    {
+      "id": "cottagecore",
+      "ja": "コテージコア",
+      "en": "cottagecore aesthetic"
+    },
+    {
+      "id": "mori_girl",
+      "ja": "森ガール",
+      "en": "mori girl aesthetic"
+    },
+    {
+      "id": "dark_academia",
+      "ja": "ダークアカデミア",
+      "en": "dark academia aesthetic"
+    },
+    {
+      "id": "light_academia",
+      "ja": "ライトアカデミア",
+      "en": "light academia aesthetic"
+    },
+    {
+      "id": "royalcore",
+      "ja": "ロイヤルコア",
+      "en": "royalcore aesthetic"
+    },
+    {
+      "id": "y2k",
+      "ja": "Y2K",
+      "en": "Y2K fashion aesthetic"
+    },
+    {
+      "id": "cyberpunk",
+      "ja": "サイバーパンク",
+      "en": "cyberpunk aesthetic"
+    },
+    {
+      "id": "goth",
+      "ja": "ゴシック",
+      "en": "gothic fashion aesthetic"
+    },
+    {
+      "id": "coquette",
+      "ja": "コケット",
+      "en": "coquette aesthetic"
+    },
+    {
+      "id": "old_money",
+      "ja": "オールドマネー",
+      "en": "old money aesthetic"
+    }
+  ],
+  "photo_style": {
+    "lighting": [
+      {
+        "id": "softbox_studio",
+        "ja": "スタジオソフトライティング",
+        "en": "soft studio lighting with softboxes"
+      },
+      {
+        "id": "natural_golden_hour",
+        "ja": "ゴールデンアワー自然光",
+        "en": "natural golden hour lighting"
+      },
+      {
+        "id": "cinematic_lighting",
+        "ja": "シネマティックライティング",
+        "en": "cinematic lighting with strong contrast"
+      }
+    ],
+    "angles": [
+      {
+        "id": "full_body",
+        "ja": "フルボディショット",
+        "en": "full body shot"
+      },
+      {
+        "id": "three_quarter",
+        "ja": "スリークォーターショット",
+        "en": "three-quarter shot"
+      },
+      {
+        "id": "close_up",
+        "ja": "クローズアップ",
+        "en": "close-up of clothing details"
+      },
+      {
+        "id": "flat_lay",
+        "ja": "フラットレイ",
+        "en": "flat lay of outfit"
+      }
+    ],
+    "style_modifiers": [
+      {
+        "id": "lookbook",
+        "ja": "ルックブック風",
+        "en": "lookbook style fashion photo"
+      },
+      {
+        "id": "editorial",
+        "ja": "エディトリアル",
+        "en": "editorial high-fashion style"
+      },
+      {
+        "id": "street_snap",
+        "ja": "ストリートスナップ",
+        "en": "street snap candid style"
+      },
+      {
+        "id": "photorealistic",
+        "ja": "フォトリアル",
+        "en": "photorealistic, 8k, highly detailed"
+      }
+    ]
+  }
+}

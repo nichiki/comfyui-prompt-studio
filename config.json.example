@@ -1,0 +1,36 @@
+{
+  "providers": {
+    "openai": {
+      "api_key": "sk-xxx",
+      "models": ["gpt-4o", "gpt-4o-mini", "o1", "o1-mini"]
+    },
+    "anthropic": {
+      "api_key": "sk-ant-xxx",
+      "models": ["claude-sonnet-4-20250514", "claude-opus-4-20250514"]
+    },
+    "gemini": {
+      "api_key": "xxx",
+      "models": ["gemini-2.0-flash", "gemini-2.0-flash-thinking"]
+    },
+    "groq": {
+      "api_key": "gsk_xxx",
+      "models": ["llama-3.3-70b-versatile", "mixtral-8x7b-32768"]
+    },
+    "mistral": {
+      "api_key": "xxx",
+      "models": ["mistral-large-latest", "mistral-small-latest"]
+    },
+    "deepseek": {
+      "api_key": "xxx",
+      "models": ["deepseek-chat", "deepseek-reasoner"]
+    },
+    "ollama": {
+      "base_url": "http://localhost:11434",
+      "models": ["llama3.2", "gemma2"]
+    },
+    "lmstudio": {
+      "base_url": "http://localhost:1234/v1",
+      "models": ["local-model"]
+    }
+  }
+}
